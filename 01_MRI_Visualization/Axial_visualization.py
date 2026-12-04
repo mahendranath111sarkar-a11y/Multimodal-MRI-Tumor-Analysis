@@ -1,6 +1,7 @@
 import nibabel as nib
 import matplotlib.pyplot as plt
 import numpy as np
+from ipywidgets import interact
 t1 = nib.load("TCGA-02-0009_1997.06.14_t1.nii.gz")
 t1_data=t1.get_fdata()
 
