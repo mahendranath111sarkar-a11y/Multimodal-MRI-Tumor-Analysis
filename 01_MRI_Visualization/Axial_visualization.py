@@ -1,3 +1,20 @@
+import nibabel as nib
+import matplotlib.pyplot as plt
+import numpy as np
+t1 = nib.load("TCGA-02-0009_1997.06.14_t1.nii.gz")
+t1_data=t1.get_fdata()
+
+mask = nib.load("TCGA-02-0009_1997.06.14_GlistrBoost.nii.gz")
+mask_data = mask.get_fdata()
+
+t2=nib.load("TCGA-02-0009_1997.06.14_t2.nii.gz")
+t2_data=t2.get_fdata()
+
+t1gd=nib.load("TCGA-02-0009_1997.06.14_t1Gd.nii.gz")
+t1gd_data=t1gd.get_fdata()
+
+t2flair=nib.load("TCGA-02-0009_1997.06.14_flair.nii.gz")
+t2flair_data=t2flair.get_fdata()
 def show_overlay(slice_num):
     tumor_mask=np.ma.masked_where(mask_data[:,:,slice_num]==0,mask_data[:,:,slice_num])
     fig,ax=plt.subplots(2,2,figsize=(6,6))
