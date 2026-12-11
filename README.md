@@ -70,13 +70,13 @@ These percentages represent the distribution of tumor-mask voxels across the ide
 
 The registered atlas and tumor segmentation are displayed together with the patient's MRI to visualize tumor location in relation to anatomical brain regions.
 
-![Atlas and Tumor Overlay](03_Automated_Atlas_Registration_Overlay_and_Tumor_Quantification/Results/atlas_overlay.png)
+![Atlas and Tumor Overlay](Automated_Atlas_Registration_Overlay_and_Tumor_Quantification/Results/03_Tumor_overlay.png)
 
 **Quantitative Report**
 
-![Tumor Quantification Report](03_Automated_Atlas_Registration_Overlay_and_Tumor_Quantification/Results/quantitative_report.png)
+![Tumor Quantification Report](Automated_Atlas_Registration_Overlay_and_Tumor_Quantification/Results/02_quantitative_report.png)
 
-[Explore Project 3 and its code](./03_Automated_Atlas_Registration_Overlay_and_Tumor_Quantification/)
+[Explore Project 3 and its code](./Automated_Atlas_Registration_Overlay_and_Tumor_Quantification/)
 
 ---
 
