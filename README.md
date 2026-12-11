@@ -14,7 +14,7 @@ The main focus of this repository is an automated workflow that combines brain a
 
 ## 1. Automated Brain Atlas Registration, Overlay and Tumor Quantification
 
-**Folder:** `03_Automated_Atlas_Registration_Overlay_and_Tumor_Quantification/`
+**Folder:** `/Automated_Atlas_Registration_Overlay_and_Tumor_Quantification/`
 
 This is the main project of this repository.
 
