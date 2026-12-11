@@ -48,22 +48,6 @@ I combined atlas registration, image resampling and tumor label analysis into a 
 - Calculated the percentage distribution of tumor voxels across the identified brain regions.
 - Sorted the results according to their voxel counts and generated a quantitative report.
 
-### Example Result
-
-The analysis identified several anatomical regions containing tumor.
-
-Some of the highest percentage values from the quantitative report were:
-
-| Anatomical brain region | Tumor voxel distribution |
-|---|---:|
-| Angular Gyrus | 22.96% |
-| Middle Temporal Gyrus, temporooccipital part | 17.00% |
-| Supramarginal Gyrus, posterior division | 13.91% |
-| Precuneous Cortex | 12.70% |
-| Lateral Occipital Cortex, superior division | 12.29% |
-
-These percentages represent the distribution of tumor-mask voxels across the identified anatomical regions, not the percentage of each brain region occupied by tumor.
-
 ### Results and Visualization
 
 **Atlas and Tumor Overlay**
