@@ -30,7 +30,7 @@ Python was used to extract tumor coordinates, draw a bounding box around the tum
 
 The bounding box was created using the minimum and maximum tumor coordinates to show its approximate location on the MRI image.
 
-![Tumor Bounding Box](01_output of tumor bounding box.png)
+![Tumor Bounding Box](01_output_of_tumor_bounding_box.png)
 
 ### 2. Tumor Area Across MRI Slices
 
