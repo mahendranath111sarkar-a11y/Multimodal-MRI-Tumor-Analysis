@@ -1,45 +1,44 @@
-# Interactive Multimodal MRI Visualization
+# Multimodal Brain MRI Visualization and Tumor Overlay
 
 ## Overview
-Developed interactive multimodal brain MRI visualization tools integrating co-registered T1-weighted, contrast-enhanced T1 (T1Gd), T2-weighted, and FLAIR sequences.
-The visualization workflow enables exploration of brain MRI volumes across three anatomical planes: axial, sagittal, and coronal, and help the doctor to compare all these 
-at a time 
 
-## Objectives
-- Integrate multiple MRI sequences from the same subject.
-- Visualize brain anatomy across three anatomical planes.
-- Enable interactive exploration of volumetric MRI data.
-- Compare different MRI contrasts for examining brain structures and tumor-associated abnormalities.
+This project involves visualizing different MRI sequences of the brain and displaying tumor segmentation on the corresponding images.
 
-## Implemented Features
-- Loading and visualization of T1, T1Gd, T2, and FLAIR MRI volumes.
-- Multimodal MRI comparison.
-- Axial, sagittal, and coronal slice visualization.
-- Interactive slice navigation.
-- Comparative examination of structural and contrast-enhanced MRI sequences.
+The MRI sequences used in this project are T1, T2, T1Gd (contrast-enhanced T1) and T2-FLAIR. The aim was to view these images, compare the different MRI sequences and observe the tumor location using segmentation masks.
 
-## Technologies Used
+## Work Done
+
+- Loaded and visualized different brain MRI sequences.
+- Displayed MRI images in axial, sagittal and coronal views.
+- Overlaid tumor segmentation masks on the MRI images.
+- Compared tumor appearance across T1, T2, T1Gd and T2-FLAIR images.
+- Used an interactive slider to view different image slices.
+
+## Tools and Libraries
+
 - Python
 - NumPy
 - Matplotlib
 - NiBabel
-- Jupyter Notebook
 - ipywidgets
 
-## Workflow
-1. Load MRI volumes using NiBabel.
-2. Extract volumetric image data.
-3. Identify corresponding anatomical slices.
-4. Visualize multiple MRI sequences across anatomical planes.
-5. Implement interactive visualization and slice navigation.
-
 ## Results
-Representative visualization outputs and screenshots will be added here.
 
-## Project Status
-Implemented visualization workflow with ongoing development.
+The following images show tumor segmentation overlays on different MRI sequences.
 
-## Author
-Mahendra Nath Sarkar  
-Integrated BS-MS Student  
-IISER Berhampur
+### 1. Axial View
+
+![Axial Tumor Overlay](1o_Axial_tumor_overlay.png)
+
+### 2. Sagittal View
+
+![Sagittal Tumor Overlay](2o_Sagittal_tumor_overlay.png)
+
+### 3. Coronal View
+
+![Coronal Tumor Overlay](3o_coronal_tumor_overlay.png)
+
+## What I Learned
+
+Through this project, I learned how to work with brain MRI data using Python, visualize different MRI sequences, display segmentation masks and compare images across different views.
+This project also helped me understand the basic steps involved in medical image processing and gave me a starting point for further work on tumor localization and brain atlas analysis.
