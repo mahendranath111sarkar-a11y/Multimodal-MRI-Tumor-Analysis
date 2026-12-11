@@ -42,13 +42,13 @@ The tumor area was calculated for different slices to observe how its size chang
 
 Tumor coordinates were plotted in 3D space to visualize the spatial distribution of the segmented tumor.
 
-![3D Tumor Visualization](tumor_3d_visualization.png)
+![3D Tumor Visualization](Results/03_3D_tumor_shape.png)
 
 ### 4. Tumor Centroid
 
 The centroid was calculated from the tumor coordinates and displayed as a point in the 3D visualization.
 
-![Tumor Centroid](tumor_centroid.png)
+![Tumor Centroid](Results/Tumor_centroid.png)
 
 ## What I Learned
 
