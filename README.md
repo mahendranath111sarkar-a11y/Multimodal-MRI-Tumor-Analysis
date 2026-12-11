@@ -74,7 +74,7 @@ The registered atlas and tumor segmentation are displayed together with the pati
 
 **Quantitative Report**
 
-![Tumor Quantification Report](Automated_Atlas_Registration_Overlay_and_Tumor_Quantification/Results/02_quantitative_Report.png)
+![Tumor Quantification Report](Automated_Atlas_Registration_Overlay_and_Tumor_Quantification/Results/02_quantative_Report.png)
 
 [Explore Project 3 and its code](./Automated_Atlas_Registration_Overlay_and_Tumor_Quantification/)
 
