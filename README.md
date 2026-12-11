@@ -74,7 +74,7 @@ The registered atlas and tumor segmentation are displayed together with the pati
 
 **Quantitative Report**
 
-![Tumor Quantification Report](Automated_Atlas_Registration_Overlay_and_Tumor_Quantification/Results/02_quantitative_report.png)
+![Tumor Quantification Report](Automated_Atlas_Registration_Overlay_and_Tumor_Quantification/Results/02_quantitative_Report.png)
 
 [Explore Project 3 and its code](./Automated_Atlas_Registration_Overlay_and_Tumor_Quantification/)
 
@@ -113,7 +113,7 @@ This project focused on identifying the location and spatial distribution of a t
 - Visualized tumor coordinates in 3D space.
 - Calculated and displayed the tumor centroid.
 
-[Explore Project 2](./02_Tumor_Boundary_Box/)
+[Explore Project 2](./02_Tumor_boundary_box/)
 
 ---
 
