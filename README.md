@@ -1,5 +1,4 @@
 # Multimodal-MRI-Tumor-Analysis
-# Multimodal MRI Tumor Analysis
 
 A collection of Python-based projects involving brain MRI visualization, tumor localization and anatomical analysis using MRI data and brain atlas information.
 
