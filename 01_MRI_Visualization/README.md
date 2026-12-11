@@ -32,11 +32,11 @@ The following images show tumor segmentation overlays on different MRI sequences
 
 ### 2. Sagittal View
 
-![Sagittal Tumor Overlay](2o_Sagittal_tumor_overlay.png)
+![Sagittal Tumor Overlay](3o_Sagittal_tumor_overlay.png)
 
 ### 3. Coronal View
 
-![Coronal Tumor Overlay](3o_coronal_tumor_overlay.png)
+![Coronal Tumor Overlay](2o_coronal_tumor_overlay.png)
 
 ## What I Learned
 
